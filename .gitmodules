@@ -1,0 +1,3 @@
+[submodule "external/mahakala"]
+	path = external/mahakala
+	url = https://github.com/Santiq22/Mahakala.git
